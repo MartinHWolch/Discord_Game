@@ -1,0 +1,6 @@
+{
+  "name": "Pop Clash",
+  "description": "A parodic monster-battler RPG and gacha game featuring pop-culture parody heroes and retro 8-bit synth soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
